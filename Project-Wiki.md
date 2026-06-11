@@ -1,6 +1,6 @@
 # openivm-spark wiki
 
-Meeting minutes for the openivm-spark project.
+Notes for the openivm-spark project that doesn't belong in git.
 
 ## Meetings
 
