@@ -4,7 +4,7 @@ Meeting minutes for the openivm-spark project.
 
 ## Meetings
 
-- [2026-06-11 — meeting](2026-06-11-meeting)
+- [2026-06-11 - meeting](2026-06-11-meeting)
 
 ## Conventions
 
